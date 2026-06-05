@@ -1,21 +1,17 @@
 ## 1\. Descriere
 
 Tally Counter
-(daca am timp aș vrea să-l fac dublu, gen ca să ții scoru pentru doi jucatori)
 
 ## 2\. All project files used;
 
 [.f3d project](proiect.f3d)
 
-STL file(s),
+[.3mf file](proiect.3mf)
 
-g code files for all printable components
+[g code file](full.gcode)
 
-## 3\. Video demo
 
-motion links, asamblare etc.
-
-## 4\. Lista componentelor
+## 3\. Lista componentelor
 
 A: Carcasă
 
@@ -31,7 +27,7 @@ B: Mecanism circular
 
 4. Roata interioara (a unitatilor)
 
-5. Gear pt. roata exterioara
+5. (nefacut) Gear pt. roata exterioara
 
 6. Gear pt. roata interioara
 
@@ -39,11 +35,21 @@ B: Mecanism circular
 
 (mult prea fancy spus, face conversia dinter unitati si zeci)
 
+C: Butoane (nefacute)
+8. buton + si clapeta de actionare gear
+9. buton - si clapita de actioanre gear
+10. actionare gear 
+11. piston pe arc pentru a tine in repaus gear-ul
 
+## 4\. Lista resurselor
 
-## 5\. Lista resurselor
+din prusa slicer, cu 30% infill:
 
-## 6\. Altele
+61.46 / 339.46 g de filament
+
+sau 20.12 m de filament
+
+## 5\. Altele
 
 Am început de la rotitele numerotate;
 
